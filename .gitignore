@@ -1,0 +1,5 @@
+*.report.json
+bin/
+obj/
+.vs/
+tmp/
